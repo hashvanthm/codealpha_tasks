@@ -1,0 +1,42 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.5; color: #1f2937; background: #eef2f7; }
+a { text-decoration: none; color: inherit; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 14px 6%; background: #4f46e5; color: #fff; }
+.logo { font-size: 1.5rem; font-weight: bold; }
+#nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+#nav a:hover { text-decoration: underline; }
+
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+h1, h2 { margin-bottom: 14px; }
+
+.btn { padding: 8px 18px; background: #4f46e5; color: #fff; border: none; border-radius: 20px; font-weight: bold; cursor: pointer; font-size: .95rem; }
+.btn:hover { background: #4338ca; }
+.btn.light { background: #e0e7ff; color: #3730a3; }
+.btn.small { padding: 5px 12px; font-size: .85rem; }
+.link-btn { background: none; border: none; cursor: pointer; font-size: .95rem; color: #6b7280; padding: 4px 8px; }
+.link-btn:hover { color: #4f46e5; }
+.link-btn.liked { color: #e11d48; font-weight: bold; }
+
+.box, .post, .profile { background: #fff; border-radius: 12px; padding: 18px; margin-bottom: 14px; box-shadow: 0 1px 4px rgba(0,0,0,.06); }
+form.box { display: flex; flex-direction: column; gap: 10px; }
+input, textarea { padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; font-family: inherit; width: 100%; }
+
+.tabs { display: flex; gap: 10px; margin-bottom: 14px; }
+.tab { padding: 6px 16px; border-radius: 20px; background: #fff; cursor: pointer; border: none; font-size: .95rem; }
+.tab.active { background: #4f46e5; color: #fff; }
+
+.post-head { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.post-head a { font-weight: bold; color: #4f46e5; }
+.muted { color: #6b7280; font-size: .85rem; }
+.post p.text { margin: 6px 0 10px; white-space: pre-wrap; word-wrap: break-word; }
+.actions { display: flex; gap: 8px; }
+.comments { margin-top: 10px; border-top: 1px solid #eee; padding-top: 10px; }
+.comment { padding: 6px 0; font-size: .95rem; }
+.comment b { color: #4f46e5; }
+.comment-form { display: flex; gap: 8px; margin-top: 8px; }
+
+.profile h1 { margin-bottom: 4px; }
+.stats { display: flex; gap: 18px; margin: 10px 0; }
+.error { color: #dc2626; margin: 6px 0; }
+.count { text-align: right; font-size: .8rem; color: #6b7280; }
